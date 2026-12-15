@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Day 14</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <h1>୨୧ Day 14 ୨୧</h1>
+    <div class="giftdivwrapper">
+        <div class="giftdiv"> 
+            <h2>Handwriting cursor (static):</h2>
+            <img src="pkkHandwriting.png"></img>
+            <br>
+            <a href="pkkHandwriting.cur" download>
+                &lt;Click here to download <b>.cur</b>&gt;
+            </a>
+        </div>
+        <div class="giftdiv"> 
+            <h2>Handwriting cursor (animated):</h2>
+            <img src="pkkHandwriting.gif"></img>
+            <br>
+            Note: The tip isn't broken, it just has a transparency thing that didn't export properly as a .gif
+            <br>
+            <a href="pkkHandwriting.ani" download>
+                &lt;Click here to download animated <b>.ani</b>&gt;
+            </a>
+        </div>
+    </div>
+    <a href="../index.html" class="backhome">BACK</a>
+  </body>
+  <audio id="audioFile">
+    <source src="Day14.mp3" type="audio/mpeg">
+  </audio>
+  <script>
+    var audioToPlay = document.getElementById("audioFile");
+    window.onload = function() {
+        audioToPlay.play()
+    }
+  </script>
+</html>
